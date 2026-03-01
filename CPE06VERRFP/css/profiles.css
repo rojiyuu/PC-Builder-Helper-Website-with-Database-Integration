@@ -1,0 +1,117 @@
+.profile-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #2b2d30; 
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    color: #e0e0e0;
+}
+.profile-container h1 {
+    color: #4CAF50; 
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+.profile-info {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.profile-info label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px; 
+    margin-bottom: 5px;
+    color: #b0b0b0;
+}
+
+.profile-info p {
+    margin-bottom: 15px; 
+    padding: 10px;
+    background-color: #23272a;
+    border-radius: 4px;
+    color: #ffffff; 
+    word-wrap: break-word; 
+}
+
+.profile-info p:last-of-type {
+    margin-bottom: 0; 
+}
+
+
+.profile-actions {
+    text-align: center;
+    margin-top: 30px;
+}
+.profile-actions button, .profile-actions a {
+    background-color: #007bff; 
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    margin: 0 10px;
+}
+.profile-actions button:hover, .profile-actions a:hover {
+    background-color: #0056b3;
+}
+.profile-actions .logout-btn {
+    background-color: #dc3545;
+}
+.profile-actions .logout-btn:hover {
+    background-color: #c82333;
+}
+
+/* Styles for the edit profile form */
+.wrapper {
+    margin-top: 50px; 
+}
+.wrapper form {
+    max-width: 500px;
+    padding: 30px;
+}
+.message {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.back-link {
+    text-align: center;
+    margin-top: 20px;
+}
+.back-link a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+/*  Styles for password change section  */
+.password-change-section {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.password-change-section h3 {
+    color: #4CAF50;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.8em;
+}
+
+.password-change-section p {
+    color: #a0a0a0;
+}
+
+.password-change-section .input {
+    margin-bottom: 20px;
+}
+

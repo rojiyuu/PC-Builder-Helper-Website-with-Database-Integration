@@ -1,0 +1,27 @@
+How to Build a PC: The Ultimate Beginner's Guide
+*Choosing the Key Components
+*The PC Case
+*The Motherboard
+* The CPU and the CPU Cooler
+* The Memory Kit
+* The Storage: SSDs and Hard Drives
+* The Power Supply
+*The Graphics Card
+* Some Extra Bits: Six RGB Fans, and an Internal USB Hub
+ Performing the PC Build, Blow by Blow
+1. Gather Your Tools
+2. Install the CPU on the Motherboard
+3. Install the Memory on the Motherboard
+4. Install the M.2 SSD on the Motherboard
+5. Mount the Motherboard in the Case
+6. Connect the Case Cables to the Motherboard
+7. Mount the CPU Cooler and Radiator
+8. Install the Power Supply, and Plug In Its Cabling
+9. Mount and Connect the SATA Drives 
+10. Install a Wi-Fi Card
+11. Mount and Connect Case Fans/RGB
+12. Install the Graphics Card
+13. Perform the Final Cable Management 
+14. Boot to BIOS and Install the OS
+
+
